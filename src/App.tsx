@@ -19,23 +19,23 @@ function StepRouter(props: {
 
   switch (stepId) {
     case 'vision':
-      return <StepVision data={data} onChange={setData} />;
+      return <StepVision data={data} onChange={(next) => setData(next)} />;
     case 'actors':
-      return <StepActors data={data} onChange={setData} />;
+      return <StepActors data={data} onChange={(next) => setData(next)} />;
     case 'flows':
-      return <StepFlows data={data} onChange={setData} />;
+      return <StepFlows data={data} onChange={(next) => setData(next)} />;
     case 'entities':
-      return <StepEntities data={data} onChange={setData} />;
+      return <StepEntities data={data} onChange={(next) => setData(next)} />;
     case 'rules':
-      return <StepRules data={data} onChange={setData} />;
+      return <StepRules data={data} onChange={(next) => setData(next)} />;
     case 'screens':
-      return <StepScreens data={data} onChange={setData} />;
+      return <StepScreens data={data} onChange={(next) => setData(next)} />;
     case 'nfr':
-      return <StepNfr data={data} onChange={setData} />;
+      return <StepNfr data={data} onChange={(next) => setData(next)} />;
     case 'export':
-      return <StepExport data={data} onChange={setData} />;
+      return <StepExport data={data} onChange={(next) => setData(next)} />;
     default:
-      return <StepVision data={data} onChange={setData} />;
+      return <StepVision data={data} onChange={(next) => setData(next)} />;
   }
 }
 
